@@ -1,0 +1,29 @@
+{
+  "admin": {
+    "password": "8c6976e5b5410415bde908bd4dee15dfb167a9c873fc4bb8a81f6f2ab448a918",
+    "name": "관리자",
+    "role": "admin",
+    "sign_path": ""
+  },
+  "w": {
+    "password": "5994471abb01112afcc18159f6cc74b4f511b99806da59b3caf5a9c173cacfc5",
+    "name": "박찬원",
+    "role": "writer",
+    "sign_path": "C:\\Users\\owner\\Downloads\\양은규.png",
+    "must_change_password": false
+  },
+  "r": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "name": "리뷰어",
+    "role": "reviewer",
+    "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA/signature.png",
+    "must_change_password": false
+  },
+  "a": {
+    "password": "03ac674216f3e15c761ee1a5e255f067953623c8b388b4459e13f978d7c846f4",
+    "name": "endod",
+    "role": "approver",
+    "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA/signature.png",
+    "must_change_password": false
+  }
+}

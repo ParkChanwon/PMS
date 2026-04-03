@@ -1,0 +1,49 @@
+{
+    "document_id": "PSUR_003",
+    "title_checked": true,
+    "title_text": "PSUR 정기보고서",
+    "pms_content": "",
+    "pms_file_path": "",
+    "created_at": "2026-03-26 10:22:29",
+    "last_updated": "2026-03-27 10:50:25",
+    "status": "completed",
+    "signatures": {
+        "writer": {
+            "name": "박찬원",
+            "sign_path": "C:/Users/owner/PycharmProjects/PMS/signatures/writer.png",
+            "date": "2026-03-26"
+        },
+        "reviewer": {
+            "name": "리뷰어",
+            "sign_path": "C:/Users/owner/PycharmProjects/PMS/signatures/writer.png",
+            "date": "2026-03-26"
+        },
+        "approver": {
+            "name": "박찬원",
+            "sign_path": "C:/Users/owner/Pictures/Screenshots/스크린샷 2025-07-17 100621.png",
+            "date": "2026-03-26"
+        }
+    },
+    "history": [
+        {
+            "step": 2,
+            "role": "reviewer",
+            "output_path": "output\\PSUR_003\\02_reviewer_signed.docx",
+            "saved_at": "2026-03-26 10:25:41"
+        },
+        {
+            "step": 2,
+            "role": "reviewer",
+            "output_path": "output\\PSUR_003\\02_reviewer_signed.pdf",
+            "saved_at": "2026-03-26 10:25:41"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "output\\PSUR_003\\03_final_approved.docx",
+            "saved_at": "2026-03-26 15:42:18"
+        }
+    ],
+    "pms_file_signature": {},
+    "revision": 1
+}

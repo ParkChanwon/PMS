@@ -1,0 +1,65 @@
+{
+    "document_id": "PSUR_007",
+    "title_checked": true,
+    "title_text": "PSUR 정기보고서",
+    "pms_content": "",
+    "pms_file_path": "C:/Users/owner/Downloads/PSUR 작성예시(PSUR)_250813.docx",
+    "pms_file_signature": {
+        "path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+        "size": 191285,
+        "mtime": 1769492486
+    },
+    "created_at": "2026-03-27 11:52:35",
+    "last_updated": "2026-04-01 14:43:14",
+    "status": "completed",
+    "revision": 1,
+    "signatures": {
+        "writer": {
+            "name": "123",
+            "sign_path": "C:/Users/owner/PycharmProjects/PMS/signatures/writer.png",
+            "date": "2026-03-27"
+        },
+        "reviewer": {
+            "name": "리뷰어",
+            "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA/signature.png",
+            "date": "2026-03-30"
+        },
+        "approver": {
+            "name": "endod",
+            "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA\\signature.png",
+            "date": "2026-04-01"
+        }
+    },
+    "history": [
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_007\\PSUR_007_1차_합본.pdf",
+            "saved_at": "2026-03-27 11:58:40"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "output\\PSUR_007\\PSUR_007_최종.pdf",
+            "saved_at": "2026-04-01 13:59:17"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "output\\PSUR_007\\PSUR_007_최종.pdf",
+            "saved_at": "2026-04-01 14:35:04"
+        },
+        {
+            "step": 3,
+            "role": "reviewer",
+            "output_path": "output\\PSUR_007\\PSUR_007_2차.pdf",
+            "saved_at": "2026-04-01 14:42:59"
+        },
+        {
+            "step": 3,
+            "role": "writer",
+            "output_path": "output\\PSUR_007\\PSUR_007_1차.pdf",
+            "saved_at": "2026-04-01 14:43:14"
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "document_id": "PSUR_001",
+    "title_checked": true,
+    "title_text": "PSUR 정기보고서",
+    "pms_content": "",
+    "pms_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_25081311111.docx",
+    "pms_file_signature": {
+        "path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_25081311111.docx",
+        "size": 204637,
+        "mtime": 1775116277
+    },
+    "created_at": "2026-04-02 14:11:05",
+    "last_updated": "2026-04-02 16:51:31",
+    "revision": 4,
+    "history": [
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "C:/Users/owner/PycharmProjects/PMS/output/PSUR\\2026-04\\PSUR_001\\PSUR_001_1차.pdf",
+            "saved_at": "2026-04-02 15:34:38"
+        },
+        {
+            "step": 2,
+            "role": "reviewer",
+            "output_path": "C:/Users/owner/PycharmProjects/PMS/output/PSUR\\2026-04\\PSUR_001\\PSUR_001_2차.pdf",
+            "saved_at": "2026-04-02 16:43:40"
+        },
+        {
+            "action": "content_updated_keep_signatures",
+            "reason": "본문 파일 변경(서명 유지)",
+            "old_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+            "new_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_25081311111.docx",
+            "saved_at": "2026-04-02 16:44:01"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "C:/Users/owner/PycharmProjects/PMS/output/PSUR\\2026-04\\PSUR_001\\PSUR_001_최종.pdf",
+            "saved_at": "2026-04-02 16:44:34"
+        },
+        {
+            "action": "content_updated_keep_signatures",
+            "reason": "본문 파일 변경(서명 유지)",
+            "old_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_25081311111.docx",
+            "new_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+            "saved_at": "2026-04-02 16:50:41"
+        },
+        {
+            "action": "content_updated_keep_signatures",
+            "reason": "본문 파일 변경(서명 유지)",
+            "old_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+            "new_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_25081311111.docx",
+            "saved_at": "2026-04-02 16:51:26"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "C:/Users/owner/PycharmProjects/PMS/output/PSUR\\2026-04\\PSUR_001\\PSUR_001_최종.pdf",
+            "saved_at": "2026-04-02 16:51:31"
+        }
+    ],
+    "signatures": {
+        "writer": {
+            "name": "박찬원",
+            "sign_path": "C:\\Users\\owner\\Downloads\\양은규.png",
+            "date": "2026-04-02"
+        },
+        "reviewer": {
+            "name": "리뷰어",
+            "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA\\signature.png",
+            "date": "2026-04-02",
+            "datetime": "2026-04-02 16:43:34"
+        },
+        "approver": {
+            "name": "endod",
+            "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA\\signature.png",
+            "date": "2026-04-02",
+            "datetime": "2026-04-02 16:44:31"
+        }
+    },
+    "status": "completed",
+    "parent_folder": "C:/Users/owner/PycharmProjects/PMS/output/PSUR",
+    "doc_folder": "C:/Users/owner/PycharmProjects/PMS/output/PSUR\\2026-04\\PSUR_001"
+}

@@ -1,0 +1,103 @@
+{
+    "document_id": "PSUR_005",
+    "title_checked": true,
+    "title_text": "hemocroma",
+    "pms_content": "",
+    "pms_file_path": "C:/Users/owner/Downloads/PSUR 작성예시(PSUR)_250813.docx",
+    "created_at": "2026-03-27 10:11:48",
+    "last_updated": "2026-04-01 14:43:28",
+    "status": "completed",
+    "signatures": {
+        "writer": {
+            "name": "1",
+            "sign_path": "C:/Users/owner/PycharmProjects/PMS/signatures/writer.png",
+            "date": "2026-03-27"
+        },
+        "reviewer": {
+            "name": "123",
+            "sign_path": "C:/Users/owner/PycharmProjects/PMS/signatures/writer.png",
+            "date": "2026-03-27"
+        },
+        "approver": {
+            "name": "1",
+            "sign_path": "C:/Users/owner/PycharmProjects/PMS/signatures/writer.png",
+            "date": "2026-03-27"
+        }
+    },
+    "history": [
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_005\\PSUR_005_cover_w.docx",
+            "saved_at": "2026-03-27 10:12:09"
+        },
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_005\\PSUR_005_cover_w.pdf",
+            "saved_at": "2026-03-27 10:12:09"
+        },
+        {
+            "action": "invalidate_signatures",
+            "reason": "본문 파일 변경",
+            "old_signatures": {
+                "writer": {
+                    "name": "박찬원",
+                    "sign_path": "C:/Users/owner/Downloads/checkbox.png",
+                    "date": "2026-03-27"
+                },
+                "reviewer": null,
+                "approver": null
+            },
+            "saved_at": "2026-03-27 10:50:35"
+        },
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_005\\PSUR_005_cover_1차.docx",
+            "saved_at": "2026-03-27 10:57:36"
+        },
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_005\\PSUR_005_cover_1차.pdf",
+            "saved_at": "2026-03-27 10:57:36"
+        },
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_005\\PSUR_005_1차.pdf",
+            "saved_at": "2026-03-27 10:57:36"
+        },
+        {
+            "step": 2,
+            "role": "reviewer",
+            "output_path": "output\\PSUR_005\\PSUR_005_2차_합본.pdf",
+            "saved_at": "2026-03-27 11:11:39"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "output\\PSUR_005\\PSUR_005_최종_합본.pdf",
+            "saved_at": "2026-03-27 11:17:51"
+        },
+        {
+            "step": 3,
+            "role": "approver",
+            "output_path": "output\\PSUR_005\\PSUR_005_최종_합본.pdf",
+            "saved_at": "2026-03-27 11:20:52"
+        },
+        {
+            "step": 3,
+            "role": "reviewer",
+            "output_path": "output\\PSUR_005\\PSUR_005_2차.pdf",
+            "saved_at": "2026-04-01 14:43:28"
+        }
+    ],
+    "pms_file_signature": {
+        "path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+        "size": 191285,
+        "mtime": 1769492486
+    },
+    "revision": 2
+}

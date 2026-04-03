@@ -1,0 +1,64 @@
+{
+    "document_id": "PSUR_010",
+    "title_checked": true,
+    "title_text": "PSUR 정기보고서",
+    "pms_content": "",
+    "pms_file_path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+    "pms_file_signature": {
+        "path": "C:\\Users\\owner\\Downloads\\PSUR 작성예시(PSUR)_250813.docx",
+        "size": 191285,
+        "mtime": 1769492486
+    },
+    "created_at": "2026-04-02 11:38:28",
+    "last_updated": "2026-04-03 10:09:48",
+    "status": "review_pending",
+    "revision": 2,
+    "signatures": {
+        "writer": {
+            "name": "박찬원",
+            "sign_path": "C:\\Users\\owner\\Downloads\\양은규.png",
+            "date": "2026-04-03",
+            "datetime": "2026-04-03 10:09:44"
+        },
+        "reviewer": null,
+        "approver": null
+    },
+    "history": [
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_010\\PSUR_010_1차.pdf",
+            "saved_at": "2026-04-02 11:38:35"
+        },
+        {
+            "step": 2,
+            "role": "reviewer",
+            "output_path": "output\\PSUR_010\\PSUR_010_2차.pdf",
+            "saved_at": "2026-04-02 11:38:51"
+        },
+        {
+            "action": "invalidate_signatures",
+            "reason": "본문 파일 변경",
+            "old_signatures": {
+                "writer": {
+                    "name": "박찬원",
+                    "sign_path": "C:\\Users\\owner\\Downloads\\양은규.png",
+                    "date": "2026-04-02"
+                },
+                "reviewer": {
+                    "name": "리뷰어",
+                    "sign_path": "C:\\Users\\owner\\Desktop\\바디텍메드 인턴 백업\\COA\\signature.png",
+                    "date": "2026-04-02"
+                },
+                "approver": null
+            },
+            "saved_at": "2026-04-02 14:14:28"
+        },
+        {
+            "step": 1,
+            "role": "writer",
+            "output_path": "output\\PSUR_010\\PSUR_010_1차.pdf",
+            "saved_at": "2026-04-03 10:09:48"
+        }
+    ]
+}
